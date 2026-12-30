@@ -16,12 +16,12 @@
     "pub": "bun run phy-pub"
   },
   "dependencies": {
-    "@phystack/hub-client": "^6.2.0"
+    "@phystack/hub-client": "^6.24.3"
   },
   "devDependencies": {
-    "@phystack/cli": "^6.2.0",
+    "@phystack/cli": "^6.2.2",
     "@phystack/ts-schema": "^4.4.74",
-    "@types/node": "^24.0.0",
+    "@types/node": "^24.19.5",
     "typescript": "^5.9.3"
   }
 }
