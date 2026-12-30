@@ -1,5 +1,8 @@
 # template-cloud
 
+[![CI](https://github.com/phystack/template-cloud-typescript/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/phystack/template-cloud-typescript/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 Starter template for scaffolding new cloud apps on the PhyStack platform.
 
 ## Overview
