@@ -8,7 +8,7 @@
         "@phystack/hub-client": "^6.24.3",
       },
       "devDependencies": {
-        "@phystack/cli": "^6.2.2",
+        "@phystack/cli": "^7.3.2",
         "@phystack/ts-schema": "^4.4.74",
         "@types/node": "^24.19.5",
         "typescript": "^5.9.3",
@@ -18,25 +18,25 @@
   "packages": {
     "@isaacs/nonrecursive-glob-match": ["@isaacs/nonrecursive-glob-match@1.1.14", "", {}, "sha512-eqjzNmPw1AyLqUOgS+CPLPCYk05vmZ1yXZeUg+Mv0Fg2YTCtPWVT87/Mf9Ybmhdvp4MSpUQofsme45w6pj+p9Q=="],
 
-    "@phystack/cli": ["@phystack/cli@6.2.2", "", { "optionalDependencies": { "@phystack/phy-darwin-arm64": "6.2.2", "@phystack/phy-darwin-x64": "6.2.2", "@phystack/phy-linux-arm64": "6.2.2", "@phystack/phy-linux-arm64-musl": "6.2.2", "@phystack/phy-linux-x64": "6.2.2", "@phystack/phy-linux-x64-musl": "6.2.2", "@phystack/phy-win32-arm64": "6.2.2", "@phystack/phy-win32-x64": "6.2.2" }, "bin": { "phy": "bin/index.js" } }, "sha512-oMaAtjarKAQsac/qTolJe5s9SucjhoA97g6DeXGRlaFVcBRuEd/Y5+dEtXP5/KFXcjzigfu0CWahD6n5/pJLKg=="],
+    "@phystack/cli": ["@phystack/cli@7.3.2", "", { "optionalDependencies": { "@phystack/phy-darwin-arm64": "7.3.2", "@phystack/phy-darwin-x64": "7.3.2", "@phystack/phy-linux-arm64": "7.3.2", "@phystack/phy-linux-arm64-musl": "7.3.2", "@phystack/phy-linux-x64": "7.3.2", "@phystack/phy-linux-x64-musl": "7.3.2", "@phystack/phy-win32-arm64": "7.3.2", "@phystack/phy-win32-x64": "7.3.2" }, "bin": { "phy": "bin/index.js" } }, "sha512-IriH1aCmVXofAuDKLi6A/YFnVrmgtwKFugyXQV3OyFFm4+yI2tCQmhJmbzCoXIOSuopzpyfz6X6G1fkTGh9DQA=="],
 
     "@phystack/hub-client": ["@phystack/hub-client@6.24.3", "", { "dependencies": { "@phystack/socket.io-proxy": "6.24.3", "socket.io-client": "^4.8.4" }, "peerDependencies": { "@roamhq/wrtc": ">=0.8.0" }, "optionalPeers": ["@roamhq/wrtc"] }, "sha512-fkSqvbt9A0n8GM/skNyFWJxvlCaU9k1twbMAXb6/bLPeWY/J3SVHcNdopvhalP4EZhaSohP1ps4d9/rt45mUAg=="],
 
-    "@phystack/phy-darwin-arm64": ["@phystack/phy-darwin-arm64@6.2.2", "", { "os": "darwin", "cpu": "arm64" }, "sha512-bbZAQsi0PjS1IE3W8MN5LBSPheRIe1HOdCmsROBCI6DWFcw3gVOAoYl8N8t8TMXnsLXedFtXZ/+uBsszNdgCaA=="],
+    "@phystack/phy-darwin-arm64": ["@phystack/phy-darwin-arm64@7.3.2", "", { "os": "darwin", "cpu": "arm64" }, "sha512-1Qmuno2G8l5g8g2wfsJzbj/mXEPuIDfvr1OzqaXrJj5MtJM+O/m8TxYY27MvOB62BFFL/LmabzgbuZNCw7pzTg=="],
 
-    "@phystack/phy-darwin-x64": ["@phystack/phy-darwin-x64@6.2.2", "", { "os": "darwin", "cpu": "x64" }, "sha512-OaeGmGL9Gu13Jb6ABNG0h2yiUHWkIbY04f2qoJjgokD70xd3imNZfJrPcY6ztCvkOJsFn4U2wLTxrlZ0PEnysg=="],
+    "@phystack/phy-darwin-x64": ["@phystack/phy-darwin-x64@7.3.2", "", { "os": "darwin", "cpu": "x64" }, "sha512-7nQpqat37JEsBnB5wE//w2HpjTg2T6Tgmo+G4aY79VCDAgodQ/VLQ8GZR+LI5ClU4Wa+vAhCFgCZ3l09S0RO2w=="],
 
-    "@phystack/phy-linux-arm64": ["@phystack/phy-linux-arm64@6.2.2", "", { "os": "linux", "cpu": "arm64", "libc": "glibc" }, "sha512-KZdUOq8/yKAHNtgXbvlGuH+JHKWz+ETk/N3Hj+b2Yu7efD3KZsPbMnqiImMTr2iRlYo+DzKlFA3uER3sOsrWSQ=="],
+    "@phystack/phy-linux-arm64": ["@phystack/phy-linux-arm64@7.3.2", "", { "os": "linux", "cpu": "arm64" }, "sha512-wf0AdPmbEeayRcKVT6/DBdsj4fYtcneaIrmwuAOsGQByo7FlBBCgc5v3fvIdaktFMRBtWMOqaC64/7HAZZoNuQ=="],
 
-    "@phystack/phy-linux-arm64-musl": ["@phystack/phy-linux-arm64-musl@6.2.2", "", { "os": "linux", "cpu": "arm64", "libc": "musl" }, "sha512-AFnG9pXOxqY00Y6CiLXdFdvx0RFXxcUufi8MvOPBJm2Se1Ee5cDjR30VLFs6Vel6ti1M2LtDYEn1pxPtRgaWTw=="],
+    "@phystack/phy-linux-arm64-musl": ["@phystack/phy-linux-arm64-musl@7.3.2", "", { "os": "linux", "cpu": "arm64" }, "sha512-Eb0o6eaNaT9JPTdFhaPj5rbRDv18bHRztz+rIe6li35A+7IlR9ICw3HcbeJu8G5ZBhw0LI96gw18EUHGTi0X5g=="],
 
-    "@phystack/phy-linux-x64": ["@phystack/phy-linux-x64@6.2.2", "", { "os": "linux", "cpu": "x64", "libc": "glibc" }, "sha512-fkktVFyjBOwfYfIMn0Qesw31fsFBdaBrfAzzfAPtDvuxlyKDuNgkfP+huvl+Jwpvrhm2AGieEv5/srtSqqB+7g=="],
+    "@phystack/phy-linux-x64": ["@phystack/phy-linux-x64@7.3.2", "", { "os": "linux", "cpu": "x64" }, "sha512-F1zMkWNRD876/amoFNVNDMdYbDrqP/fWrMNOIuhzOT573KkQ59TEaBata+L3WvioJiqZA1gUGguzeq+KZa03Mw=="],
 
-    "@phystack/phy-linux-x64-musl": ["@phystack/phy-linux-x64-musl@6.2.2", "", { "os": "linux", "cpu": "x64", "libc": "musl" }, "sha512-4Eqy3pg7GozSKN92GJylurwnrCudMQfstfcEQ/CxwjVQT0pBElT5QhLEn8UzrYp74wxsyKmsGXL3ZSkU+v4qSA=="],
+    "@phystack/phy-linux-x64-musl": ["@phystack/phy-linux-x64-musl@7.3.2", "", { "os": "linux", "cpu": "x64" }, "sha512-JvSwyPONIDqVzDP6lvt8df5yljkEnGE7f+Mt2c1MY7mhtFBtV157uqQjsww4nm903eDPSCk8w45vY8p/w61WOA=="],
 
-    "@phystack/phy-win32-arm64": ["@phystack/phy-win32-arm64@6.2.2", "", { "os": "win32", "cpu": "arm64" }, "sha512-xklAGb3z3yDUKfqi+AFs0rDURp6ufOwl94UOmeFX+SFzDDer0N9T15xyWiawdDQOlTm5sc174dN9Bl1UhK6W7g=="],
+    "@phystack/phy-win32-arm64": ["@phystack/phy-win32-arm64@7.3.2", "", { "os": "win32", "cpu": "arm64" }, "sha512-gPPHmwM620HZ8gJUM+xpHudTGA4e3KEakCEDKwXZsB20HbtwOSeXpm7KbLmC++X3ZNDSyqj4kDQDZ/JWyOJ49A=="],
 
-    "@phystack/phy-win32-x64": ["@phystack/phy-win32-x64@6.2.2", "", { "os": "win32", "cpu": "x64" }, "sha512-Rcj4J3G5gC6W4dU+ocxVbR5wrUY9u9aP2H4tjsBn60tZwgLFjpyiuDfrftZ38u7pS2eoIvlp4il6hz6/bRB+zg=="],
+    "@phystack/phy-win32-x64": ["@phystack/phy-win32-x64@7.3.2", "", { "os": "win32", "cpu": "x64" }, "sha512-9XTQk2G44NqghQMLi0A0DVSrZwUzxGyyaS0yxOpNIBhVKQdZn3YQ4GvjNdIyqFXhtXTOCyXCMMSfl/MPXtwTUA=="],
 
     "@phystack/socket.io-proxy": ["@phystack/socket.io-proxy@6.24.3", "", { "dependencies": { "socket.io-client": "^4.8.4" }, "optionalDependencies": { "https-proxy-agent": "^7.0.6" } }, "sha512-tqm8QwCACqYoI0k7D8mE9/6myF9v6dEiYcweIfkumFLgDrzzPAmCpGH7mPYxmH3bae2nWqOXsud7Zt6c7A13EQ=="],
 
