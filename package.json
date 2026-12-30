@@ -21,7 +21,7 @@
   },
   "devDependencies": {
     "@phystack/cli": "^6.2.2",
-    "@phystack/ts-schema": "^4.4.74",
+    "@phystack/ts-schema": "^5.1.0",
     "@types/node": "^24.19.5",
     "typescript": "^5.9.3"
   }

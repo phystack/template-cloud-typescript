@@ -9,7 +9,7 @@
       },
       "devDependencies": {
         "@phystack/cli": "^6.2.2",
-        "@phystack/ts-schema": "^4.4.74",
+        "@phystack/ts-schema": "^5.1.0",
         "@types/node": "^24.19.5",
         "typescript": "^5.9.3",
       },
@@ -26,13 +26,13 @@
 
     "@phystack/phy-darwin-x64": ["@phystack/phy-darwin-x64@6.2.2", "", { "os": "darwin", "cpu": "x64" }, "sha512-OaeGmGL9Gu13Jb6ABNG0h2yiUHWkIbY04f2qoJjgokD70xd3imNZfJrPcY6ztCvkOJsFn4U2wLTxrlZ0PEnysg=="],
 
-    "@phystack/phy-linux-arm64": ["@phystack/phy-linux-arm64@6.2.2", "", { "os": "linux", "cpu": "arm64", "libc": "glibc" }, "sha512-KZdUOq8/yKAHNtgXbvlGuH+JHKWz+ETk/N3Hj+b2Yu7efD3KZsPbMnqiImMTr2iRlYo+DzKlFA3uER3sOsrWSQ=="],
+    "@phystack/phy-linux-arm64": ["@phystack/phy-linux-arm64@6.2.2", "", { "os": "linux", "cpu": "arm64" }, "sha512-KZdUOq8/yKAHNtgXbvlGuH+JHKWz+ETk/N3Hj+b2Yu7efD3KZsPbMnqiImMTr2iRlYo+DzKlFA3uER3sOsrWSQ=="],
 
-    "@phystack/phy-linux-arm64-musl": ["@phystack/phy-linux-arm64-musl@6.2.2", "", { "os": "linux", "cpu": "arm64", "libc": "musl" }, "sha512-AFnG9pXOxqY00Y6CiLXdFdvx0RFXxcUufi8MvOPBJm2Se1Ee5cDjR30VLFs6Vel6ti1M2LtDYEn1pxPtRgaWTw=="],
+    "@phystack/phy-linux-arm64-musl": ["@phystack/phy-linux-arm64-musl@6.2.2", "", { "os": "linux", "cpu": "arm64" }, "sha512-AFnG9pXOxqY00Y6CiLXdFdvx0RFXxcUufi8MvOPBJm2Se1Ee5cDjR30VLFs6Vel6ti1M2LtDYEn1pxPtRgaWTw=="],
 
-    "@phystack/phy-linux-x64": ["@phystack/phy-linux-x64@6.2.2", "", { "os": "linux", "cpu": "x64", "libc": "glibc" }, "sha512-fkktVFyjBOwfYfIMn0Qesw31fsFBdaBrfAzzfAPtDvuxlyKDuNgkfP+huvl+Jwpvrhm2AGieEv5/srtSqqB+7g=="],
+    "@phystack/phy-linux-x64": ["@phystack/phy-linux-x64@6.2.2", "", { "os": "linux", "cpu": "x64" }, "sha512-fkktVFyjBOwfYfIMn0Qesw31fsFBdaBrfAzzfAPtDvuxlyKDuNgkfP+huvl+Jwpvrhm2AGieEv5/srtSqqB+7g=="],
 
-    "@phystack/phy-linux-x64-musl": ["@phystack/phy-linux-x64-musl@6.2.2", "", { "os": "linux", "cpu": "x64", "libc": "musl" }, "sha512-4Eqy3pg7GozSKN92GJylurwnrCudMQfstfcEQ/CxwjVQT0pBElT5QhLEn8UzrYp74wxsyKmsGXL3ZSkU+v4qSA=="],
+    "@phystack/phy-linux-x64-musl": ["@phystack/phy-linux-x64-musl@6.2.2", "", { "os": "linux", "cpu": "x64" }, "sha512-4Eqy3pg7GozSKN92GJylurwnrCudMQfstfcEQ/CxwjVQT0pBElT5QhLEn8UzrYp74wxsyKmsGXL3ZSkU+v4qSA=="],
 
     "@phystack/phy-win32-arm64": ["@phystack/phy-win32-arm64@6.2.2", "", { "os": "win32", "cpu": "arm64" }, "sha512-xklAGb3z3yDUKfqi+AFs0rDURp6ufOwl94UOmeFX+SFzDDer0N9T15xyWiawdDQOlTm5sc174dN9Bl1UhK6W7g=="],
 
@@ -40,7 +40,7 @@
 
     "@phystack/socket.io-proxy": ["@phystack/socket.io-proxy@6.24.3", "", { "dependencies": { "socket.io-client": "^4.8.4" }, "optionalDependencies": { "https-proxy-agent": "^7.0.6" } }, "sha512-tqm8QwCACqYoI0k7D8mE9/6myF9v6dEiYcweIfkumFLgDrzzPAmCpGH7mPYxmH3bae2nWqOXsud7Zt6c7A13EQ=="],
 
-    "@phystack/ts-schema": ["@phystack/ts-schema@4.4.74", "", { "dependencies": { "ts-json-schema-generator": "^2.3.0" }, "bin": { "ts-schema": "cli.js" } }, "sha512-gNyKsD0zYRhQaqUiio/UQuHxghCGmQUy9fLU0K/h0M+X5YetlVvLeVZARuwM0kNulSR8lz74qt/VWOvYYTC/CA=="],
+    "@phystack/ts-schema": ["@phystack/ts-schema@5.1.0", "", { "dependencies": { "ts-json-schema-generator": "^2.10.0" }, "bin": { "ts-schema": "dist/cli.js" } }, "sha512-EvhjH6hg+9Gr99AptJZ/TUgpWTOpq7Ee0lwlCZc84PWxTTMtbyN/ao3VXIxlOqKZVbbLwXZAA7jO1vY9mJTFAw=="],
 
     "@socket.io/component-emitter": ["@socket.io/component-emitter@3.1.2", "", {}, "sha512-9BCxFwvbGg/RsZK9tjXd8s4UcwR0MWeFQ1XEKIQVVvAGJyINdrqKMcTRyLoK8Rse1GjzLV9cwjWV1olXRWEXVA=="],
 
